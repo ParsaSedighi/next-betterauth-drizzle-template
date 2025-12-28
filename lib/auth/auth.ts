@@ -1,5 +1,5 @@
 import { betterAuth } from "better-auth";
-import { db } from "@/lib/db";
+import { db } from "@/db/db";
 import { nextCookies } from "better-auth/next-js";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 
